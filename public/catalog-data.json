@@ -1,0 +1,90 @@
+[
+  {
+    "id": 0,
+    "name": "Pepperoni Pizza",
+    "image": "/assets/pizza-0.jpg",
+    "desc": "Pepperoni croustillant, sauce marinara et fromage fondant.",
+    "price": 1290,
+    "variant": 0,
+    "category": "Carnivores",
+    "classic": true,
+    "badge": "Populaire"
+  },
+  {
+    "id": 1,
+    "name": "Supreme Pizza",
+    "image": "/assets/pizza-1.jpg",
+    "desc": "Pepperoni, porc, bœuf, champignons, poivrons verts et oignons rouges.",
+    "price": 1590,
+    "variant": 1,
+    "category": "Carnivores",
+    "classic": false,
+    "badge": "Signature"
+  },
+  {
+    "id": 2,
+    "name": "Cheese Pizza",
+    "image": "/assets/pizza-2.jpg",
+    "desc": "Une recette classique à la sauce marinara et au fromage fondant.",
+    "price": 1090,
+    "variant": 2,
+    "category": "Végétariennes",
+    "classic": true,
+    "badge": ""
+  },
+  {
+    "id": 3,
+    "name": "Backyard BBQ Chicken Pizza",
+    "image": "/assets/pizza-3.jpg",
+    "desc": "Poulet grillé, sauce barbecue, bacon fumé et oignons rouges.",
+    "price": 1550,
+    "variant": 3,
+    "category": "Carnivores",
+    "classic": false,
+    "badge": ""
+  },
+  {
+    "id": 4,
+    "name": "Buffalo Chicken",
+    "image": "/assets/pizza-4.jpg",
+    "desc": "Poulet grillé, sauce buffalo, poivrons et oignons rouges.",
+    "price": 1550,
+    "variant": 4,
+    "category": "Carnivores",
+    "classic": false,
+    "badge": ""
+  },
+  {
+    "id": 5,
+    "name": "Meat Lover’s® Pizza",
+    "image": "/assets/pizza-5.jpg",
+    "desc": "Pepperoni, saucisse italienne, jambon, bacon, porc et bœuf.",
+    "price": 1790,
+    "variant": 5,
+    "category": "Carnivores",
+    "classic": false,
+    "badge": ""
+  },
+  {
+    "id": 6,
+    "name": "Veggie Lover’s® Pizza",
+    "image": "/assets/pizza-6.jpg",
+    "desc": "Champignons, oignons, poivrons verts, tomates et olives noires.",
+    "price": 1490,
+    "variant": 6,
+    "category": "Végétariennes",
+    "classic": false,
+    "badge": ""
+  },
+  {
+    "id": 7,
+    "name": "Original Pan® Pizza",
+    "image": "/assets/hero.jpg",
+    "desc": "Pâte croustillante à l’extérieur et moelleuse à l’intérieur, présentée ici au pepperoni.",
+    "price": 1390,
+    "variant": 0,
+    "category": "Classiques",
+    "classic": true,
+    "badge": "Pâte signature"
+  }
+]

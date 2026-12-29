@@ -1,0 +1,41 @@
+{
+  "camera": {
+    "yaw": 0.35,
+    "pitch": 0.79
+  },
+  "variants": [
+    {
+      "id": "pepperoni",
+      "variant": 0
+    },
+    {
+      "id": "supreme",
+      "variant": 1
+    },
+    {
+      "id": "cheese",
+      "variant": 2
+    },
+    {
+      "id": "bbq-chicken",
+      "variant": 3
+    },
+    {
+      "id": "buffalo-chicken",
+      "variant": 4
+    },
+    {
+      "id": "meat-lovers",
+      "variant": 5
+    },
+    {
+      "id": "veggie-lovers",
+      "variant": 6
+    }
+  ],
+  "crusts": [
+    "Hand Tossed",
+    "Original Pan",
+    "Thin 'N Crispy"
+  ]
+}
